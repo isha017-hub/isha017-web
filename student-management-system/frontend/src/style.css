@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@400;600&display=swap');
+:root { --ink:#17263c; --navy:#1e3a5f; --paper:#f3f6fa; --line:#d5deea; --mark:#ffd166; --red:#b3261e; }
+* { box-sizing: border-box; }
+body { margin:0; font-family:Lexend, system-ui, sans-serif; background:var(--paper); color:var(--ink); }
+.layout { display:grid; grid-template-columns:220px 1fr; min-height:100vh; }
+nav { background:var(--navy); color:#fff; padding:24px 14px; display:flex; flex-direction:column; gap:8px; }
+nav strong { font-size:1.15rem; margin-bottom:18px; }
+nav button { background:none; text-align:left; }
+nav button.active { background:var(--mark); color:var(--ink); }
+main { padding:28px; min-width:0; }
+h1 { margin-top:0; }
+button { font:inherit; border:0; border-radius:6px; padding:9px 14px; background:var(--navy); color:#fff; cursor:pointer; }
+button:disabled { opacity:.6; }
+button.ghost { background:#e4ebf4; color:var(--ink); }
+button.danger { background:var(--red); }
+:focus-visible { outline:3px solid #e09b00; outline-offset:2px; }
+.stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); border-top:4px solid var(--navy); background:#fff; margin:0; }
+.stats div { padding:16px; border:1px solid var(--line); }
+.stats dd { margin:6px 0 0; font-size:2rem; font-weight:600; }
+.panel { background:#fff; border:1px solid var(--line); border-radius:8px; padding:16px; }
+.scroll { overflow-x:auto; }
+table { width:100%; border-collapse:collapse; white-space:nowrap; }
+th, td { text-align:left; padding:10px; border-bottom:1px solid var(--line); }
+.actions { display:flex; gap:8px; }
+input { font:inherit; width:100%; padding:10px; border:1px solid var(--line); border-radius:6px; }
+input[aria-invalid=true] { border-color:var(--red); }
+.search { max-width:380px; margin-bottom:14px; }
+.form { display:grid; grid-template-columns:1fr 1fr; gap:16px; max-width:720px; }
+label { display:grid; gap:6px; align-content:start; }
+small { color:var(--red); }
+.notice { background:#dcf3e4; padding:12px; border-radius:6px; }
+.notice.error { background:#fbe2e0; color:var(--red); }
+@media (max-width:720px) {
+  .layout { grid-template-columns:1fr; align-content:start; }
+  nav { flex-direction:row; flex-wrap:wrap; padding:12px; }
+  nav strong { width:100%; margin:0; }
+  main { padding:16px; }
+  .form { grid-template-columns:1fr; }
+}
