@@ -1,0 +1,14 @@
+{
+  "name": "experiment-07-mongodb-database",
+  "version": "1.0.0",
+  "description": "Experiment 07 MongoDB Database",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "mongoose": "^8.9.5"
+  }
+}

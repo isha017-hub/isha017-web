@@ -1,0 +1,15 @@
+{
+  "name": "assignment-04-railway-ticket-graphql-api",
+  "version": "1.0.0",
+  "description": "Assignment 04 Railway Ticket GraphQL API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "express-graphql": "^0.12.0",
+    "graphql": "^15.10.1"
+  }
+}

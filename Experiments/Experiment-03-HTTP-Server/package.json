@@ -1,0 +1,11 @@
+{
+  "name": "experiment-03-http-server",
+  "version": "1.0.0",
+  "description": "Experiment 03 HTTP Server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {}
+}

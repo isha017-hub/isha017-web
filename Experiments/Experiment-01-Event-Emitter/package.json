@@ -1,0 +1,11 @@
+{
+  "name": "experiment-01-event-emitter",
+  "version": "1.0.0",
+  "description": "Experiment 01 Event Emitter",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {}
+}

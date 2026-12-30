@@ -1,0 +1,11 @@
+{
+  "name": "experiment-05-http-routing",
+  "version": "1.0.0",
+  "description": "Experiment 05 HTTP Routing",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {}
+}
